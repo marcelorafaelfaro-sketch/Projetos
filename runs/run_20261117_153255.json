@@ -1,0 +1,29 @@
+{
+  "prompt": "Ache o bug em calc.py. Nao edite nenhum arquivo. Responda em ate 5 linhas.",
+  "resultados": [
+    {
+      "cli": "codex",
+      "ok": false,
+      "erro": "timeout 180s",
+      "segundos": 180.0
+    },
+    {
+      "cli": "claude",
+      "ok": false,
+      "returncode": 1,
+      "texto": "Not logged in · Please run /login",
+      "stderr": "Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.",
+      "segundos": 6.0
+    },
+    {
+      "cli": "agy",
+      "ok": true,
+      "returncode": 0,
+      "texto": "O bug em [calc.py](file:///home/marcelorafael/triad-lab/calc.py#L1) está na função `soma(a, b)`, que utiliza o operador de subtração (`-`) em vez de adição (`+`), retornando `a - b` em vez de `a + b`.",
+      "stderr": "",
+      "segundos": 16.1
+    }
+  ],
+  "revisao": null,
+  "git_alterado": ""
+}

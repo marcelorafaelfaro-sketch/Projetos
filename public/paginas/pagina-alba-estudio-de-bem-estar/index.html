@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b2a29">
+<title>ALBA — Estúdio de bem-estar</title>
+<meta name="description" content="ALBA é um estúdio pessoal de bem-estar: pequenos rituais de respiração, seu ritmo do dia e o anel Alba Um. Conceito interativo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231b2a29'/%3E%3Cg stroke='%23efd9b8' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M16 6v20M7.3 11l17.4 10M7.3 21l17.4-10'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./fontes.css">
+</head>
+<body data-scene="0">
+<div class="atmosphere" id="atm" aria-hidden="true">
+  <div class="sky"></div><div class="sky-mist"></div><div class="sky-shade"></div><div class="ambient-light"></div><div class="ambient-grain"></div>
+</div>
+
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="logo" href="#estudio" aria-label="alba estúdio"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 22a11 11 0 0 1 22 0"/><path d="M2.5 26h27"/><circle cx="16" cy="22" r="3.2" fill="currentColor" stroke="none"/></svg><span>alba<i>.</i></span></a>
+  <nav class="pill-nav" aria-label="Principal">
+    <a href="#estudio" class="on">O estúdio</a><a href="#ritmo">Seu ritmo</a><a href="#objeto">Objeto 01</a><a href="#rituais">Rituais</a>
+  </nav>
+  <div class="topo__dir"><span class="demo"><i></i>EXPERIÊNCIA DEMO</span></div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="estudio">
+  <div class="hero__txt">
+    <p class="eyebrow"><i></i>UM ESTÚDIO PESSOAL DE BEM-ESTAR</p>
+    <h1>Mova-se no<br>seu próprio<br><em>ritmo.</em></h1>
+    <p class="lead">Um espaço de silêncio entre o que você sente e o que o seu corpo está dizendo.</p>
+    <p class="mini"><span class="seta">↗</span>O progresso tem o seu próprio passo.</p>
+    <p class="data">DIA DE EXEMPLO · 9 DE SETEMBRO DE 2026</p>
+  </div>
+
+  <div class="anel" id="objeto">
+    <div class="orbit" aria-hidden="true"></div>
+    <div class="orbit-label"><span>OBJETO / 01</span><span>ALBA UM</span></div>
+    <div class="orbit-coord" aria-hidden="true">360°<span>EXPLORAÇÃO</span></div>
+    <div class="ring-canvas" id="ringCanvas" role="group" aria-label="Visualizador 3D do anel Alba Um" tabindex="0"></div>
+    <div class="ring-ctl">
+      <div class="ring-ctl__linha"><span id="dica">↔ Arraste para explorar</span><button type="button" id="girar" aria-pressed="true">❚❚ Pausar</button><button type="button" id="resetar" aria-label="Reiniciar rotação">↺</button></div>
+      <div class="finish" id="finish" role="group" aria-label="Acabamento do anel"></div>
+      <p class="ring-nome">Alba Um <span>—</span> <b id="finishNome">Jade</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="cards" id="ritmo">
+  <article class="glass card card--resp">
+    <div class="card__top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 8h9a2.5 2.5 0 100-5M3 12h14a3 3 0 110 6M3 16h6"/></svg><span>UM MOMENTO PARA VOCÊ</span><i>↗</i></div>
+    <h3>Volte à calma.</h3><p>Um respiro fundo. Uma nova perspectiva.</p>
+    <button class="card__fim" type="button" data-sessao="1"><span>Começar a respirar →</span><small>1 min</small></button>
+  </article>
+
+  <article class="glass card card--duplo">
+    <div class="metade">
+      <div class="card__top"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg><b>Sono</b></div>
+      <p class="num">7<small>h</small> 42<small>min</small></p>
+      <div class="barras" id="barras" aria-hidden="true"></div>
+      <p class="rodape">Descansado e renovado</p>
+    </div>
+    <div class="metade">
+      <div class="card__top"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 3c1 3 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4 0-6 1-9z"/></svg><b>Movimento</b></div>
+      <p class="num">6.284<small>passos</small></p>
+      <svg class="spark" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path id="spark" fill="none" stroke="#efd9b8" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <p class="rodape">79% da meta de passos</p>
+    </div>
+  </article>
+
+  <article class="glass card card--vitais">
+    <div class="card__top"><b>Seu corpo, num relance</b><i>↗</i></div>
+    <div class="barra"><span style="width:88%"></span></div>
+    <div class="vitais">
+      <div><p class="cap">EQUILÍBRIO DO DIA</p><p class="grande">88<small>/ 100</small></p><p class="est">✦ No seu elemento</p></div>
+      <div class="vitais__d">
+        <p><span class="n">54</span> bpm<br><small>Frequência de repouso</small></p>
+        <p><span class="n">68</span> ms<br><small>VFC</small></p>
+      </div>
+    </div>
+    <div class="card__fim card__fim--s"><span>• Em equilíbrio</span><span>Seus sinais →</span></div>
+  </article>
+</section>
+
+<p class="divisor"><span>ABRA UM POUCO DE ESPAÇO PARA VOCÊ</span></p>
+
+<section class="rituais" id="rituais">
+  <div class="rituais__cab">
+    <div>
+      <p class="eyebrow"><i></i>MENOS CORRERIA. MAIS ESPAÇO.</p>
+      <h2>Pequenos rituais.<br><em>Um ritmo mais suave.</em></h2>
+    </div>
+    <p class="rituais__t">Você não precisa de uma rotina nova.<br>Só de um pouco de espaço na que já tem.</p>
+  </div>
+  <div class="rituais__g">
+    <article class="glass pratica" data-sessao="1">
+      <div class="pratica__top"><span>01</span><span>1 MIN <i>↗</i></span></div>
+      <div class="simbolo s1"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M3 8h9a2.5 2.5 0 100-5M3 12h14a3 3 0 110 6M3 16h6"/></svg></div>
+      <p class="cap">ENTRE UMA COISA E OUTRA</p><h3>O pequeno reset</h3><p>Um minuto para voltar ao presente.</p>
+      <button class="card__fim" type="button" data-sessao="1"><span>Tirar um momento</span><b>→</b></button>
+    </article>
+    <article class="glass pratica" data-sessao="3">
+      <div class="pratica__top"><span>02</span><span>3 MIN <i>↗</i></span></div>
+      <div class="simbolo s2"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+      <p class="cap">QUANDO A VIDA FICA BARULHENTA</p><h3>Um respiro maior</h3><p>Deixe o dia assentar. Abra um pouco mais de espaço.</p>
+      <button class="card__fim" type="button" data-sessao="3"><span>Tirar um momento</span><b>→</b></button>
+    </article>
+    <article class="glass pratica" data-sessao="5">
+      <div class="pratica__top"><span>03</span><span>5 MIN <i>↗</i></span></div>
+      <div class="simbolo s3"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg></div>
+      <p class="cap">NA HORA DE DESACELERAR</p><h3>Um pouso suave</h3><p>Um fim de dia mais lento, uma respiração de cada vez.</p>
+      <button class="card__fim" type="button" data-sessao="5"><span>Tirar um momento</span><b>→</b></button>
+    </article>
+  </div>
+
+  <article class="glass momentos" id="momentos">
+    <div class="momentos__t">
+      <span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 12a9 9 0 109-9 9 9 0 00-6.4 2.6L3 8M3 3v5h5M12 7v5l3 2"/></svg></span>
+      <div><h3>Seus momentos de calma</h3><p>Sessões concluídas, salvas neste aparelho.</p></div>
+      <p class="minutos"><b id="minutos">0</b><span>MINUTOS<br>DE ESPAÇO</span></p>
+    </div>
+    <div class="card__fim momentos__f"><span id="momMsg">Toda prática começa com uma pequena pausa.</span><button type="button" data-sessao="1" id="momBtn">Faça seu primeiro minuto →</button></div>
+  </article>
+</section>
+</main>
+
+<footer class="rodape-site">
+  <div class="rodape-site__g">
+    <div><a class="logo" href="#estudio"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 22a11 11 0 0 1 22 0"/><path d="M2.5 26h27"/><circle cx="16" cy="22" r="3.2" fill="currentColor" stroke="none"/></svg><span>alba<i>.</i></span></a><p>Desacelere. Sintonize.</p></div>
+    <nav><a href="#estudio">O estúdio</a><a href="#ritmo">Seu ritmo</a><a href="#objeto">Objeto 01</a><a href="#rituais">Rituais</a></nav>
+    <div class="rodape-site__c">
+      <button class="cena" id="cena" type="button"><i></i><span id="cenaNome">Névoa verde</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4"/></svg></button>
+      <label class="mov"><span>Efeitos de movimento</span><input type="checkbox" id="mov" checked><i></i></label>
+    </div>
+  </div>
+  <p class="rodape-site__b"><span>© 2026 ALBA ESTÚDIO · CONCEITO INTERATIVO</span><span>DADOS DE EXEMPLO · AS CONFIGURAÇÕES FICAM NESTE APARELHO</span></p>
+</footer>
+
+<div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT">
+  <div class="dlg__f" data-fechar></div>
+  <div class="dlg__c">
+    <button class="dlg__x" type="button" data-fechar aria-label="Fechar">✕</button>
+    <p class="dlg__eb" id="dlgEb">SUA PAUSA DE 1 MINUTO</p>
+    <h2 id="dlgT">Um pouco de espaço para respirar.</h2>
+    <p class="dlg__p">Deixe os ombros soltarem. Siga um ritmo confortável.</p>
+    <div class="resp" id="resp"><div class="resp__orb" id="orb"></div>
+      <div class="resp__lab"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M3 8h9a2.5 2.5 0 100-5M3 12h14a3 3 0 110 6M3 16h6"/></svg><strong id="respT" aria-live="polite">Encontre a sua calma.</strong><span id="respS">1:00 restante</span></div>
+    </div>
+    <div class="prog"><i id="prog"></i></div>
+    <div class="dlg__a"><button class="primario" type="button" id="iniciar">Começar · 1 minuto</button><button class="texto" type="button" data-fechar id="fimBtn">Encerrar sessão</button></div>
+    <p class="dlg__h" id="dlgH">Fechar encerra a sessão. Só as sessões concluídas são salvas.</p>
+  </div>
+</div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/","three/examples/jsm/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.15.0/index.js","gsap/ScrollTrigger":"https://cdn.jsdelivr.net/npm/gsap@3.15.0/ScrollTrigger.js","@splinetool/runtime":"https://cdn.jsdelivr.net/npm/@splinetool/runtime@2.0.173/build/runtime.js"}}</script>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
